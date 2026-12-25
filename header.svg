@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" role="img" aria-label="Zambo, embedded systems">
+<style>
+.t{stroke-dasharray:4000;animation:s 5s linear both}
+@keyframes s{from{stroke-dashoffset:4000}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.t{animation:none}}
+</style>
+<rect width="900" height="310" rx="16" fill="#0d1117"/>
+<text x="70" y="92" fill="#f0f6fc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="600">Zambo</text>
+<text x="72" y="126" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19">Embedded systems, and whatever I can invent with them</text>
+<g stroke="#21262d" stroke-width="1" stroke-dasharray="2 5" fill="none"><path d="M72 170V270"/><path d="M212 170V270"/><path d="M352 170V270"/><path d="M492 170V270"/><path d="M632 170V270"/><path d="M772 170V270"/><path d="M72 220H828"/></g>
+<path class="t" d="M72 196H86H100V244H114H128V196H142V244H156V196H170H184V244H198V196H212V244H226V196H240V244H254V196H268V244H282H296H310H324H338V196H352V244H366V196H380V244H394V196H408V244H422V196H436H450V244H464H478V196H492V244H506V196H520V244H534H548V196H562V244H576H590H604H618V196H632V244H646V196H660V244H674V196H688H702H716H730V244H744H758V196H772V244H786V196H800H814H828" fill="none" stroke="#39c5e8" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="828" y="288" text-anchor="end" fill="#6e7681" font-family="Consolas, Menlo, monospace" font-size="12">UART, 8N1</text>
+</svg>

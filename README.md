@@ -19,6 +19,6 @@ Institut Mines-Télécom, France.
 
 ### What I want to work on
 
-Autonomous systems, edge AI, aerospace, or anything else embedded. I'm not set on one field, I just want it to be technical and hard.
+Autonomous systems, edge AI, aerospace, or anything else embedded.
 
 If you're building something like that, [send me a message](https://github.com/BanzoWorld/BanzoWorld/issues/new).
